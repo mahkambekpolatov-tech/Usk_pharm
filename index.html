@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USK Pharm — For your life | Sun'iy intellekt asosidagi tibbiy va dorixona ekotizimi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0B132B',
+                        cardBg: '#1C2541/85',
+                        accentGreen: '#00F5D4',
+                        accentBlue: '#4CC9F0',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .bg-hero-pattern {
+            background-image: linear-gradient(to bottom, rgba(11, 19, 43, 0.85), rgba(11, 19, 43, 0.92)), url('10631.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-card {
+            background: rgba(28, 37, 65, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-white font-sans antialiased selection:bg-accentGreen selection:text-darkBg bg-hero-pattern min-h-screen">
+
+    <!-- HEADER -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="text-accentGreen text-3xl font-bold"><i class="fa-solid fa-dna animate-pulse"></i></div>
+                <div>
+                    <span class="text-2xl font-black tracking-wider text-white">USK <span class="text-accentGreen font-light">pharm</span></span>
+                    <p class="text-[10px] text-accentGreen tracking-widest uppercase font-medium">For your life</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                <a href="#asosiy" class="hover:text-accentGreen transition">Asosiy</a>
+                <a href="#dorixona" class="hover:text-accentGreen transition">AI Dorixona & Retsept</a>
+                <a href="#hamshira" class="hover:text-accentGreen transition">AI Hamshira</a>
+                <a href="#aloqa" class="hover:text-accentGreen transition">Aloqa</a>
+            </nav>
+            <a href="#dorixona" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-accentGreen to-accentBlue text-darkBg font-bold text-sm shadow-lg shadow-accentGreen/20 hover:opacity-90 transition">
+                Buyurtma berish
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="asosiy" class="pt-32 pb-20 md:pt-44 md:pb-32 px-6 max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-accentGreen/10 text-accentGreen border border-accentGreen/20 mb-6 backdrop-blur-md">
+                <i class="fa-solid fa-sparkles mr-2"></i> Smart Medical & Pharmacy Hub v2.0
+            </span>
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6 drop-shadow-md">
+                Sizning sog'ligingiz — <span class="text-transparent bg-clip-text bg-gradient-to-r from-accentGreen to-accentBlue">bizning ustuvorligimiz</span>
+            </h1>
+            <p class="text-slate-300 text-lg mb-8 leading-relaxed">
+                Retseptni rasmga oling — AI barcha dorilarni va qabul qilish tartibini aniqlab, eng arzon narxda uyingizga yetkazib beradi. Malakali hamshirani esa bir tugma orqali chaqiring!
+            </p>
+            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#dorixona" class="px-8 py-4 rounded-xl bg-gradient-to-r from-accentGreen to-accentBlue text-darkBg font-bold text-center shadow-lg shadow-accentGreen/20 hover:opacity-90 transition">
+                    Retseptni yuklash
+                </a>
+                <a href="#hamshira" class="px-8 py-4 rounded-xl glass-card text-white font-semibold text-center hover:border-accentGreen transition">
+                    Hamshira chaqirish
+                </a>
+            </div>
+        </div>
+        <div class="glass-card p-6 rounded-3xl shadow-2xl relative">
+            <div class="absolute -top-3 -right-3 bg-accentGreen text-darkBg text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow">
+                Live AI System
+            </div>
+            <div class="space-y-4">
+                <div class="bg-darkBg/70 p-4 rounded-2xl border border-slate-800 flex items-center space-x-3">
+                    <div class="text-accentGreen text-xl"><i class="fa-solid fa-camera"></i></div>
+                    <div>
+                        <p class="text-xs text-slate-400">Retsept tahlili</p>
+                        <p class="text-sm font-medium">OCR va AI orqali avtomatik o'qish</p>
+                    </div>
+                </div>
+                <div class="bg-darkBg/70 p-4 rounded-2xl border border-slate-800 flex items-center space-x-3">
+                    <div class="text-accentBlue text-xl"><i class="fa-solid fa-truck-fast"></i></div>
+                    <div>
+                        <p class="text-xs text-slate-400">Dostavka xizmati</p>
+                        <p class="text-sm font-medium">30 daqiqada uyingizga yetkazish</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI DORIXONA & RETSEPT SCANNER SECTION -->
+    <section id="dorixona" class="py-20 border-t border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-accentGreen text-sm font-bold uppercase tracking-widest">AI Dorixona & Retsept</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">Retseptni skanerlang va buyurtma bering</h2>
+                <p class="text-slate-300">Shifokor yozuvini rasmga yuklang, sun'iy intellekt dorilarni o'qib, narxlarini chiqaradi va dostavka qiladi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Upload Box -->
+                <div class="glass-card p-6 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fa-solid fa-file-arrow-up text-accentGreen mr-2"></i> Retsept yuklash</h3>
+                        <label for="prescriptionFile" class="border-2 border-dashed border-slate-600 rounded-2xl h-56 flex flex-col items-center justify-center text-slate-300 hover:border-accentGreen cursor-pointer transition p-4 text-center bg-darkBg/40 block">
+                            <i class="fa-solid fa-camera text-4xl mb-3 text-accentGreen"></i>
+                            <p id="fileNameDisplay" class="text-sm font-medium">Retsept qog'ozini rasmga oling yoki tanlang</p>
+                            <span class="text-xs text-slate-400 mt-2">PNG, JPG formatlar</span>
+                        </label>
+                        <input type="file" id="prescriptionFile" class="hidden" accept="image/*" onchange="handleFileSelect(event)">
+                    </div>
+                    <button onclick="analyzePrescription()" class="mt-6 w-full py-3 rounded-xl bg-accentGreen text-darkBg font-bold hover:opacity-90 transition">
+                        <i class="fa-solid fa-wand-magic-sparkles mr-2"></i> AI orqali tahlil qilish
+                    </button>
+                </div>
+
+                <!-- Results & Price Table -->
+                <div class="lg:col-span-2 glass-card p-6 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fa-solid fa-pills text-accentBlue mr-2"></i> Aniqlangan dorilar va narxlar</h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead>
+                                    <tr class="text-slate-400 border-b border-slate-700">
+                                        <th class="pb-3">Dori nomi</th>
+                                        <th class="pb-3">Qabul qilish tartibi</th>
+                                        <th class="pb-3">Narxi</th>
+                                        <th class="pb-3">Holati</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="medicineTableBody" class="text-white divide-y divide-slate-800">
+                                    <tr>
+                                        <td colspan="4" class="py-8 text-center text-slate-400">Hozircha retsept yuklanmadi. Retsept rasmini yuklab, tahlil tugmasini bosing.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-700 flex flex-col sm:flex-row justify-between items-center">
+                        <div class="mb-4 sm:mb-0">
+                            <span class="text-slate-300 text-sm">Jami summa: </span>
+                            <span id="totalPrice" class="text-2xl font-black text-white ml-2">0 so'm</span>
+                        </div>
+                        <button onclick="orderDelivery()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-accentGreen to-accentBlue text-darkBg font-bold shadow-lg shadow-accentGreen/20 hover:opacity-90 transition flex items-center justify-center">
+                            <i class="fa-solid fa-truck-fast mr-2"></i> Dostavka chaqirish (30 min)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI HAMSHIRA SECTION -->
+    <section id="hamshira" class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-accentBlue text-sm font-bold uppercase tracking-widest">AI Hamshira Xizmati</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">Malakali hamshiralarni uyingizga buyurtma qiling</h2>
+                <p class="text-slate-300">Ukol qilish, sistema qo'yish yoki parvarish qilish uchun eng yaqin va tajribali hamshiralarni tanlang.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Nurse Card 1 -->
+                <div class="glass-card p-6 rounded-3xl hover:border-accentBlue transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-14 h-14 rounded-full bg-accentBlue/20 flex items-center justify-center text-accentBlue text-xl font-bold">
+                                <i class="fa-solid fa-user-nurse"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Zilola Karimova</h4>
+                                <p class="text-xs text-slate-300">Tajriba: 7 yil • Shifokor yordamchisi</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm mb-6 bg-darkBg/60 p-3 rounded-xl border border-slate-800">
+                            <span class="text-slate-300">Reyting:</span>
+                            <span class="text-amber-400 font-bold"><i class="fa-solid fa-star mr-1"></i> 4.9 (120+ buyurtma)</span>
+                        </div>
+                    </div>
+                    <button onclick="orderNurse('Zilola Karimova')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-accentBlue hover:text-darkBg font-bold transition">
+                        Buyurtma berish
+                    </button>
+                </div>
+
+                <!-- Nurse Card 2 -->
+                <div class="glass-card p-6 rounded-3xl hover:border-accentBlue transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-14 h-14 rounded-full bg-accentBlue/20 flex items-center justify-center text-accentBlue text-xl font-bold">
+                                <i class="fa-solid fa-user-nurse"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Jasur Sobirov</h4>
+                                <p class="text-xs text-slate-300">Tajriba: 5 yil • Reanimatsiya hamshirasi</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm mb-6 bg-darkBg/60 p-3 rounded-xl border border-slate-800">
+                            <span class="text-slate-300">Reyting:</span>
+                            <span class="text-amber-400 font-bold"><i class="fa-solid fa-star mr-1"></i> 4.8 (95+ buyurtma)</span>
+                        </div>
+                    </div>
+                    <button onclick="orderNurse('Jasur Sobirov')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-accentBlue hover:text-darkBg font-bold transition">
+                        Buyurtma berish
+                    </button>
+                </div>
+
+                <!-- Nurse Card 3 -->
+                <div class="glass-card p-6 rounded-3xl hover:border-accentBlue transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-14 h-14 rounded-full bg-accentBlue/20 flex items-center justify-center text-accentBlue text-xl font-bold">
+                                <i class="fa-solid fa-user-nurse"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Malika Toshmatova</h4>
+                                <p class="text-xs text-slate-300">Tajriba: 10 yil • Oliy toifali hamshira</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm mb-6 bg-darkBg/60 p-3 rounded-xl border border-slate-800">
+                            <span class="text-slate-300">Reyting:</span>
+                            <span class="text-amber-400 font-bold"><i class="fa-solid fa-star mr-1"></i> 5.0 (210+ buyurtma)</span>
+                        </div>
+                    </div>
+                    <button onclick="orderNurse('Malika Toshmatova')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-accentBlue hover:text-darkBg font-bold transition">
+                        Buyurtma berish
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOTIFICATION MODAL -->
+    <div id="notificationModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm hidden">
+        <div class="glass-card p-8 rounded-3xl max-w-md w-full mx-4 text-center border border-accentGreen/30 shadow-2xl">
+            <div id="modalIcon" class="text-5xl text-accentGreen mb-4"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 id="modalTitle" class="text-2xl font-bold mb-2">Muvaffaqiyatli!</h3>
+            <p id="modalMessage" class="text-slate-300 mb-6 text-sm">Buyurtmangiz qabul qilindi.</p>
+            <button onclick="closeModal()" class="w-full py-3 rounded-xl bg-accentGreen text-darkBg font-bold hover:opacity-90 transition">
+                Tushunarli
+            </button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="aloqa" class="bg-darkBg/90 border-t border-slate-800 py-12 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+            <div class="flex items-center space-x-3">
+                <div class="text-accentGreen text-2xl font-bold"><i class="fa-solid fa-dna"></i></div>
+                <div>
+                    <span class="text-xl font-bold text-white">USK <span class="text-accentGreen font-light">pharm</span></span>
+                    <p class="text-[10px] text-accentGreen tracking-widest uppercase">For your life</p>
+                </div>
+            </div>
+            <p class="text-sm text-slate-400">© 2026 USK Pharm. Barcha huquqlar himoyalangan.</p>
+            <div class="flex space-x-4 text-slate-300">
+                <a href="#" class="hover:text-accentGreen transition"><i class="fa-brands fa-telegram text-xl"></i></a>
+                <a href="#" class="hover:text-accentGreen transition"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="#" class="hover:text-accentGreen transition"><i class="fa-brands fa-facebook text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        function handleFileSelect(event) {
+            const file = event.target.files[0];
+            if (file) {
+                document.getElementById('fileNameDisplay').innerText = "Tanlandi: " + file.name;
+            }
+        }
+
+        function analyzePrescription() {
+            const fileInput = document.getElementById('prescriptionFile');
+            if (fileInput.files.length === 0) {
+                showModal("Diqqat", "Iltimos, avval retsept rasmini yuklang!", "fa-triangle-exclamation", "#F59E0B");
+                return;
+            }
+
+            // Simulyatsiya qilingan AI tahlil jarayoni
+            const tableBody = document.getElementById('medicineTableBody');
+            tableBody.innerHTML = `
+                <tr>
+                    <td colspan="4" class="py-8 text-center text-accentGreen animate-pulse">
+                        <i class="fa-solid fa-spinner fa-spin mr-2"></i> AI retseptni tahlil qilmoqda...
+                    </td>
+                </tr>
+            `;
+
+            setTimeout(() => {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td class="py-4 font-medium">Amoksitsillin 500mg</td>
+                        <td class="py-4 text-slate-300">Kuniga 2 mahal (ovqatdan keyin)</td>
+                        <td class="py-4 font-bold text-accentGreen">24,000 so'm</td>
+                        <td class="py-4"><span class="bg-emerald-500/20 text-emerald-400 px-2.5 py-1 rounded-full text-xs font-semibold">Mavjud</span></td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 font-medium">Paratsetamol 500mg</td>
+                        <td class="py-4 text-slate-300">Isitma chiqqanda 1 tadan</td>
+                        <td class="py-4 font-bold text-accentGreen">8,500 so'm</td>
+                        <td class="py-4"><span class="bg-emerald-500/20 text-emerald-400 px-2.5 py-1 rounded-full text-xs font-semibold">Mavjud</span></td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 font-medium">Arbidol 200mg</td>
+                        <td class="py-4 text-slate-300">Kuniga 3 mahal</td>
+                        <td class="py-4 font-bold text-accentGreen">45,000 so'm</td>
+                        <td class="py-4"><span class="bg-emerald-500/20 text-emerald-400 px-2.5 py-1 rounded-full text-xs font-semibold">Mavjud</span></td>
+                    </tr>
+                `;
+                document.getElementById('totalPrice').innerText = "77,500 so'm";
+            }, 1500);
+        }
+
+        function orderDelivery() {
+            const totalPrice = document.getElementById('totalPrice').innerText;
+            if (totalPrice === "0 so'm") {
+                showModal("Xatolik", "Savatda dorilar mavjud emas. Avval retseptni tahlil qiling!", "fa-circle-exclamation", "#EF4444");
+                return;
+            }
+            showModal("Buyurtma qabul qilindi! 🚚", `Jami ${totalPrice}lik dorilar uchun dostavka xizmati chaqirildi. Kuryer 30 daqiqada manzilingizga yetib boradi.`, "fa-truck-fast", "#00F5D4");
+        }
+
+        function orderNurse(nurseName) {
+            showModal("Hamshira buyurtma qilindi! 👩‍⚕️", `${nurseName} bilan bog'lanildi. U tez orada ko'rsatilgan manzilga yo'l oladi.`, "fa-user-nurse", "#4CC9F0");
+        }
+
+        function showModal(title, message, iconClass, iconColor) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalMessage').innerText = message;
+            const iconEl = document.getElementById('modalIcon');
+            iconEl.innerHTML = `<i class="fa-solid ${iconClass}"></i>`;
+            iconEl.style.color = iconColor;
+            document.getElementById('notificationModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('notificationModal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
